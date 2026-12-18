@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="caja-texto">
+    <a id="aura" href="index.html">Vuelve a la página principal</a><br>
+    
+    <h3 id="pro"><p>Formulario de Registro de Usuario</p></h3>
+    <form action="#" method="POST">
+        <div id="caja1">
+        <div>
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre_usuarios" required>
+        </div>
+        <br>
+        <div>
+           <label for="años">Edad:</label>
+            <input type="number" min="15" max="120" id="años" name="edad_usuarios" required>
+        </div>
+        <br>
+        <div>
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" name="correo_usurarios" required>
+        </div>
+        <br>
+        <div>
+            <label for="especialidad">Selecciona tu especialidad</label>
+            <select id="curso" name="especialidad" required>
+                <option value="">--Elige una opción--</option>
+                <option value="Historia">Historia</option>
+                <option value="Filosofía">Filosofía</option>
+                <option value="Matemáticas">Matemáticas</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="clave">Contraseña</label>
+            <input type="password" id="clave" name="password_usuarios" required>
+        </div>
+        <br>
+        <button type="submit">Enviar Registro</button>
+        
+    </form>
+</div>
+    
+    
+<script src="java.js"></script>
+</body>
+</html>
